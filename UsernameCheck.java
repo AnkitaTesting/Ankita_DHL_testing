@@ -16,7 +16,6 @@ import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 import org.cysecurity.cspf.jvl.model.DBConnect;
-import org.json.JSONArray;
 import org.json.JSONObject;
 
 /**
@@ -42,9 +41,6 @@ public class UsernameCheck extends HttpServlet {
                Connection con=new DBConnect().connect(getServletContext().getRealPath("/WEB-INF/config.properties"));
                String user=request.getParameter("username").trim();
                JSONObject json=new JSONObject();
-                JSONArray jsont=new JSONArray();
-                
-
                 if(con!=null && !con.isClosed())
                 {
                     ResultSet rs=null;
